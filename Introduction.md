@@ -4,6 +4,13 @@ https://developer.hashicorp.com/terraform/intro
 
 ## 3 Stages
 
+```mermaid
+graph TD;
+    init-->plan;
+    plan-->apply;
+    apply-->destroy;
+```
+
 ### `terraform init`
 
 * Initialize a working directory
@@ -21,5 +28,10 @@ https://developer.hashicorp.com/terraform/intro
 * Not all the details are known in `plan` state. Things like content's `md5` hash will be known after apply.
 
 
-`terraform apply` - Apply configuration and achieve desired state
+### `terraform apply` 
+- Apply configuration and achieve desired state
 
+
+### `terraform destroy`
+
+Destroy everything created in the plan
