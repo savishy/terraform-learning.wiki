@@ -1,5 +1,7 @@
 ## Variables
 
+> The standard is to store variables in a `variables.tf` file.
+
 ### Input Variables
 * Parameters for a Terraform module
 
@@ -18,5 +20,19 @@ resource "local_file" "games" {
 ~
 ```
 
+### Specifying Input Variables
+
+#### Environment Variables
+
+
+#### Command-Line
+
+
+#### `terraform.tfvars` or terraform.tfvars.json`
+
+
 ### Output Variables
 * Output of execution
+
+
+## Variable DataTypes
