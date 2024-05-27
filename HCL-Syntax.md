@@ -1,16 +1,20 @@
-## Variables
+# Variables
 
 > The standard is to store variables in a `variables.tf` file.
 
-### Input Variables
+## Input Variables
+* Equivalent to function arguments
 * Parameters for a Terraform module
 
+
 ```hcl
+# Declared in "variable" block.
 variable "filename" {
         default = "/home/rhyme/game.txt"
         type = string
 }
 
+# Use variables by prefixing with "var".
 resource "local_file" "games" {
         filename = var.filename
         sensitive_content = "fifa2021"
@@ -20,19 +24,34 @@ resource "local_file" "games" {
 ~
 ```
 
-### Specifying Input Variables
+## Specifying Input Variables
 
-#### Environment Variables
-
-
-#### Command-Line
+### Environment Variables
 
 
-#### `terraform.tfvars` or terraform.tfvars.json`
+### Command-Line
 
 
-### Output Variables
-* Output of execution
+### `terraform.tfvars` or terraform.tfvars.json`
 
 
-## Variable DataTypes
+## Output Variables
+* Equivalent to function return values
+* Output of execution.
+
+
+## Variable Data Types
+
+Simple Types
+* `string`
+* `number`
+* `bool`
+
+Complex Types
+* `list(TYPE)`
+
+
+
+## References
+* [Input Variables](https://developer.hashicorp.com/terraform/language/values/variables)
+* [Data Types(https://developer.hashicorp.com/terraform/language/values/variables#type-constraints)
