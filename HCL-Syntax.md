@@ -32,7 +32,7 @@ resource "local_file" "games" {
 ### Command-Line
 
 
-### `terraform.tfvars` or terraform.tfvars.json`
+### `terraform.tfvars` or `terraform.tfvars.json`
 
 
 ## Output Variables
@@ -49,7 +49,10 @@ Simple Types
 
 Complex Types
 * `list(TYPE)`
-
+* `set(TYPE)`
+* `map(TYPE)`
+* `object`
+* `tuple`
 
 
 ## References
