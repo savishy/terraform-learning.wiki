@@ -5,9 +5,9 @@
 * Most often Terraform infers dependencies automatically.
 * To explicitly declare that something depends on another, use `depends_on`. 
 
-# Invoke Executables Locally
+# Invoke Executables
 
-[`local-exec`](https://developer.hashicorp.com/terraform/language/resources/provisioners/local-exec) provisioner.
+Use the [`local-exec`](https://developer.hashicorp.com/terraform/language/resources/provisioners/local-exec) provisioner to run executable on local machine after the resource is provisioned.
 
 ```hcl
 resource "aws_instance" "web" {
@@ -17,6 +17,8 @@ resource "aws_instance" "web" {
   }
 }
 ```
+
+To invoke executable on remote machine after provisioning, use [`remote-exec`](https://developer.hashicorp.com/terraform/language/resources/provisioners/remote-exec).
 
 > ❗ Provisioners are a last-resort; only when TF does not support it. [Read the doc.](https://developer.hashicorp.com/terraform/language/resources/provisioners/syntax#provisioners-are-a-last-resort)
 
