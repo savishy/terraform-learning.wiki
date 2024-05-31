@@ -4,3 +4,15 @@
 * Root Modules can call child modules.
 
 https://developer.hashicorp.com/terraform/language/modules
+
+suggested code organization
+
+```bash
+.
+├── dev_vars.tfvars
+├── main.tf # logic
+├── prod_vars.tfvars # separate variable values per environment
+└── variables.tf # declare variables
+
+
+```
